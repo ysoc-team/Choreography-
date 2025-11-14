@@ -1,0 +1,8 @@
+{
+  "name": "ChoreoRockstar: AI Dance Grader",
+  "description": "Upload a keyframe image and a description of your dance choreography to get expert feedback and a score from an AI judge. Perfect your moves and become a future rock star!",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
